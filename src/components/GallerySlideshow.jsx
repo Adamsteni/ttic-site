@@ -35,16 +35,14 @@ export default function GallerySlideshow({ item, active, onOpenLightbox }) {
         className="w-full h-full object-cover cursor-pointer group-hover:scale-105 transition-transform duration-500"
       />
 
-      <span className={`absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-bold pointer-events-none ${badgeClass}`}>
-        {badge}
-      </span>
+      {badge && (
+        <span className={`absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-bold pointer-events-none ${badgeClass}`}>
+          {badge}
+        </span>
+      )}
 
       {multiple && (
         <>
-          <span className="slide-counter absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy/85 text-white text-[11px] font-bold pointer-events-none">
-            {index + 1} / {slides.length}
-          </span>
-
           <button
             type="button"
             onClick={(e) => step(e, -1)}

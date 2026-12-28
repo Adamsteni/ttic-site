@@ -57,8 +57,7 @@ export const galleryItems = [
   {
     id: 'heritage',
     category: 'sports',
-    badge: 'Sports & Culture',
-    badgeClass: 'bg-gold text-navy',
+    badge: '',
     fallback: 'https://placehold.co/800x500/F2B705/0F294A?text=Nigerian+Cultural+Day',
     title: 'Nigerian Cultural Heritage Day',
     description: 'Celebrating unity in diversity through traditional attire, drama, music, and cuisine.',
