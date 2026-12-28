@@ -194,7 +194,7 @@ export async function downloadBrochure() {
     font('helvetica', 'normal', 7.5, C.white);
     doc.text('Opposite Amac MARKET, Benny Rose Road, Lugbe Abuja', M + 6, 254);
     doc.text('Monday - Friday: 8:00 AM - 4:00 PM', M + 6, 260);
-    doc.text('+234 800 123 4567  |  +234 809 876 5432', M + 6, 266);
+    doc.text('+234 803 366 6525', M + 6, 266);
     doc.text('admissions@thingstocomeacademy.edu.ng', M + 6, 272);
     font('helvetica', 'normal', 7, C.horizon);
     doc.text('maps.app.goo.gl/vphbDE4PZ3c5YCd89', 112, 254);

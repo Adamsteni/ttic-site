@@ -44,8 +44,7 @@ export default function Contact({ onTourSubmitted }) {
                 <div>
                   <h3 className="font-bold text-navy text-sm">Admissions Desk &amp; WhatsApp</h3>
                   <p className="text-sm text-slate-600 mt-0.5">
-                    <a href="tel:+2348001234567" className="hover:text-navy font-semibold">+234 800 123 4567</a> &nbsp;|&nbsp;
-                    <a href="tel:+2348098765432" className="hover:text-navy font-semibold">+234 809 876 5432</a>
+                    <a href="tel:+2348033666525" className="hover:text-navy font-semibold">+234 803 366 6525</a>
                   </p>
                   <p className="text-xs text-slate-500 mt-0.5">Email: admissions@thingstocomeacademy.edu.ng</p>
                 </div>

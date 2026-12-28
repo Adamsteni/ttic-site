@@ -27,9 +27,9 @@ export default function Header({ onOpenVisit }) {
             </span>
           </div>
           <div className="hidden md:flex items-center gap-6 text-slate-200">
-            <a href="tel:+2348001234567" className="inline-flex items-center gap-1.5 hover:text-gold transition">
+            <a href="tel:+2348033666525" className="inline-flex items-center gap-1.5 hover:text-gold transition">
               <Phone className="w-3.5 h-3.5 text-gold" />
-              <span>+234 800 123 4567</span>
+              <span>+234 803 366 6525</span>
             </a>
             <span className="inline-flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5 text-gold" />

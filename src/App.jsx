@@ -92,7 +92,7 @@ export default function App() {
 
       {/* FLOATING WHATSAPP CHAT BUTTON */}
       <a
-        href="https://wa.me/2348001234567?text=Hello%20Things%20To%20Come%20International%20Academy%2C%20I%20would%20like%20to%20make%20an%20admission%20enquiry."
+        href="https://wa.me/2348033666525?text=Hello%20Things%20To%20Come%20International%20Academy%2C%20I%20would%20like%20to%20make%20an%20admission%20enquiry."
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with Admissions on WhatsApp"
