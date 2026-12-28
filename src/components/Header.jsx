@@ -7,7 +7,7 @@ const navLinks = [
   { href: '#tiers', label: 'Academic Tiers' },
   { href: '#admissions', label: 'Admissions' },
   { href: '#campus-life', label: 'Campus Life' },
-  { href: '#calendar', label: 'Term Calendar' },
+  { href: '#about-the-school', label: 'About the School' },
   { href: '#contact', label: 'Contact' },
 ];
 
@@ -91,7 +91,7 @@ export default function Header({ onOpenVisit }) {
           {[
             ...navLinks.slice(0, 3),
             { href: '#campus-life', label: 'Campus Life & Gallery' },
-            { href: '#calendar', label: 'Term Calendar' },
+            { href: '#about-the-school', label: 'About the School' },
             { href: '#contact', label: 'Contact & Location' },
           ].map((link) => (
             <a key={link.label} href={link.href} onClick={closeMobileMenu} className="block px-3 py-2.5 rounded-lg text-navy font-semibold hover:bg-horizon-soft">

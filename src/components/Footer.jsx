@@ -22,7 +22,7 @@ export default function Footer() {
               <li><a href="#tiers" className="hover:text-gold transition">Academic Tiers</a></li>
               <li><a href="#admissions" className="hover:text-gold transition">Admissions Process</a></li>
               <li><a href="#campus-life" className="hover:text-gold transition">Campus Life &amp; Gallery</a></li>
-              <li><a href="#calendar" className="hover:text-gold transition">Term Calendar</a></li>
+              <li><a href="#about-the-school" className="hover:text-gold transition">About the School</a></li>
             </ul>
           </div>
 

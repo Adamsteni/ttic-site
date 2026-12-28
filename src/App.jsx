@@ -5,7 +5,7 @@ import About from './components/About.jsx';
 import AcademicTiers from './components/AcademicTiers.jsx';
 import Admissions from './components/Admissions.jsx';
 import CampusLife from './components/CampusLife.jsx';
-import TermCalendar from './components/TermCalendar.jsx';
+import AboutTheSchool from './components/AboutTheSchool.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import Lightbox from './components/Lightbox.jsx';
@@ -84,7 +84,7 @@ export default function App() {
         <AcademicTiers onOpenVisit={openVisit} />
         <Admissions onDownloadBrochure={handleDownloadBrochure} />
         <CampusLife onOpenLightbox={openLightbox} />
-        <TermCalendar />
+        <AboutTheSchool />
         <Contact onTourSubmitted={handleTourSubmitted} />
       </main>
 
