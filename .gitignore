@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Raw full-size camera originals (site uses optimized copies in public/gallery-images)
+Things to Come Picture/
+/gallery-images/
+
+# Legacy static backup
+original-static-page.html
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
