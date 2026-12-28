@@ -11,14 +11,14 @@ export default function AboutTheSchool() {
               <div className="rounded-2xl overflow-hidden bg-navy-dark aspect-[3/4]">
                 <img
                   src="gallery-images/about-the-founder.jpg"
-                  onError={(e) => { e.currentTarget.src = 'https://placehold.co/800x1000/0F294A/F2B705?text=About+the+Founder'; }}
+                  onError={(e) => { e.currentTarget.src = 'https://placehold.co/800x1000/0F294A/F2B705?text=The+Founder'; }}
                   alt="Founder of Things To Come International Academy"
                   className="w-full h-full object-cover object-top"
                 />
               </div>
               <div className="px-3 pt-4 pb-1 flex items-center justify-between gap-3">
                 <div>
-                  <p className="text-xs uppercase tracking-wider text-gold font-bold">About the Founder</p>
+                  <p className="text-xs uppercase tracking-wider text-gold font-bold">The Founder</p>
                   <p className="font-serif font-bold text-lg text-white">Things To Come International Academy</p>
                 </div>
                 <div className="w-9 h-9 rounded-full bg-gold/15 text-gold flex items-center justify-center flex-shrink-0">
