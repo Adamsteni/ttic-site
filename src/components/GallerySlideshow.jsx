@@ -47,7 +47,7 @@ export default function GallerySlideshow({ item, active, onOpenLightbox }) {
             type="button"
             onClick={(e) => step(e, -1)}
             aria-label="Previous photo"
-            className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-navy/80 hover:bg-navy text-white flex items-center justify-center text-lg leading-none transition cursor-pointer"
+            className={`absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-navy/80 hover:bg-navy text-white flex items-center justify-center text-lg leading-none transition-all duration-200 cursor-pointer ${hovered ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}
           >
             &#8249;
           </button>
@@ -55,7 +55,7 @@ export default function GallerySlideshow({ item, active, onOpenLightbox }) {
             type="button"
             onClick={(e) => step(e, 1)}
             aria-label="Next photo"
-            className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-navy/80 hover:bg-navy text-white flex items-center justify-center text-lg leading-none transition cursor-pointer"
+            className={`absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-navy/80 hover:bg-navy text-white flex items-center justify-center text-lg leading-none transition-all duration-200 cursor-pointer ${hovered ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}
           >
             &#8250;
           </button>

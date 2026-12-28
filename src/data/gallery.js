@@ -18,9 +18,9 @@ export const galleryItems = [
   {
     id: 'montessori',
     category: 'early',
-    badge: 'Early Years',
+    badge: 'Students',
     badgeClass: 'bg-horizon text-navy',
-    fallback: 'https://placehold.co/800x500/B8D4E8/0F294A?text=Reading+%26+Literacy+Nook',
+    fallback: 'https://placehold.co/800x500/B8D4E8/0F294A?text=Students',
     title: 'Interactive Montessori Rooms',
     description: 'Bright, tactile learning aids that make phonics and counting joyful for toddlers.',
     alt: 'Interactive Montessori Rooms',
