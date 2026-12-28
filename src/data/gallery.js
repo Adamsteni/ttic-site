@@ -3,14 +3,6 @@ const imageSequence = (prefix, count, pad = 2) =>
     `gallery-images/${prefix}-${String(i + 1).padStart(pad, '0')}.jpg`
   );
 
-export const galleryFilters = [
-  { id: 'all', label: 'All Highlights' },
-  { id: 'labs', label: 'Classrooms & Labs' },
-  { id: 'early', label: 'Early Years' },
-  { id: 'sports', label: 'Sports & Culture' },
-  { id: 'clubs', label: 'Clubs & Extracurricular' },
-];
-
 export const galleryItems = [
   {
     id: 'science-labs',
