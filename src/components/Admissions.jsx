@@ -29,6 +29,10 @@ const documents = [
 
 const faqs = [
   {
+    question: 'Is the school a WAEC, NECO and NABTEB examination centre?',
+    answer: 'Yes. Things To Come International Academy follows the Nigerian and West African curriculum and is an examination centre for WAEC, NECO and NABTEB. We prepare students thoroughly for these national examinations — as well as BECE and JAMB UTME — and candidates can sit their exams right here on campus.',
+  },
+  {
     question: 'What are the daily school operating hours?',
     answer: <>Morning assembly begins promptly at <strong>7:45 AM</strong>. School closes at <strong>2:45 PM</strong> from Monday to Thursday and at <strong>1:30 PM</strong> on Fridays.</>,
   },
