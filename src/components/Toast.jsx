@@ -6,7 +6,7 @@ export default function Toast({ toast, onClose }) {
   return (
     <div
       id="toastBanner"
-      className="fixed top-24 right-4 left-4 sm:left-auto sm:max-w-md z-50 flex items-start gap-3 bg-navy text-white p-4 rounded-2xl shadow-2xl border-l-4 border-gold"
+      className="fixed top-24 right-4 left-4 sm:left-auto sm:max-w-md z-50 flex items-start gap-3 bg-navy dark:bg-night-soft text-white p-4 rounded-2xl shadow-2xl border-l-4 border-gold"
     >
       <div className="w-8 h-8 rounded-full bg-gold/20 text-gold flex items-center justify-center flex-shrink-0 mt-0.5">
         <CheckCircle className="w-5 h-5" />

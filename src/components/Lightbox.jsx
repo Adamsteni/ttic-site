@@ -26,7 +26,7 @@ export default function Lightbox({ lightbox, onClose, onStep }) {
   return (
     <div
       id="lightbox"
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-navy-dark/95 backdrop-blur-sm p-4 sm:p-8"
+      className="fixed inset-0 z-[60] flex items-center justify-center bg-navy-dark/95 dark:bg-[#050B14]/95 backdrop-blur-sm p-4 sm:p-8"
       role="dialog"
       aria-modal="true"
       aria-label="Gallery photo slideshow"

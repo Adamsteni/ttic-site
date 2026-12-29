@@ -11,6 +11,7 @@ import Footer from './components/Footer.jsx';
 import Lightbox from './components/Lightbox.jsx';
 import VisitModal from './components/VisitModal.jsx';
 import Toast from './components/Toast.jsx';
+import useDarkMode from './hooks/useDarkMode.js';
 
 const TOUR_MESSAGE =
   'Thank you for your interest in Things To Come International Academy. Our Admissions Desk will reach out via phone/WhatsApp shortly.';
@@ -19,6 +20,7 @@ export default function App() {
   const [visit, setVisit] = useState({ open: false, tier: 'Pre-Nursery & Nursery' });
   const [toast, setToast] = useState(null);
   const [lightbox, setLightbox] = useState(null);
+  const [dark, toggleDark] = useDarkMode();
   const toastTimer = useRef(null);
 
   useEffect(() => () => clearTimeout(toastTimer.current), []);
@@ -76,7 +78,7 @@ export default function App() {
 
   return (
     <>
-      <Header onOpenVisit={openVisit} />
+      <Header onOpenVisit={openVisit} dark={dark} onToggleDark={toggleDark} />
 
       <main>
         <Hero onOpenVisit={openVisit} onDownloadBrochure={handleDownloadBrochure} />

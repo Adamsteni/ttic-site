@@ -4,6 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Things To Come International Academy | Primus inter pares</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ttic-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
     <meta name="description" content="Things To Come International Academy — Nurturing excellence from Pre-Nursery through Primary and Secondary education in Nigeria. Primus inter pares." />
 
     <!-- Google Fonts: Merriweather (Classic Institutional Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
@@ -11,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   </head>
-  <body class="bg-white text-slate-800 font-sans antialiased selection:bg-gold selection:text-navy">
+  <body class="bg-white dark:bg-night text-slate-800 dark:text-slate-200 font-sans antialiased selection:bg-gold selection:text-navy">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

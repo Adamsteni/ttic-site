@@ -2,7 +2,7 @@ import { BookOpen } from 'lucide-react';
 
 export default function AboutTheSchool() {
   return (
-    <section id="about-the-school" className="py-16 sm:py-24 bg-navy text-white">
+    <section id="about-the-school" className="py-16 sm:py-24 bg-navy dark:bg-night-soft text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Founder Portrait */}
@@ -28,7 +28,6 @@ export default function AboutTheSchool() {
             </div>
           </div>
 
-          {/*PLACEHOLDER COPY — replace the paragraphs below with the official Founder / School biography when supplied.*/}
           <div className="lg:col-span-7 space-y-6">
             <span className="inline-block px-3.5 py-1 rounded-full bg-white/10 text-gold text-xs font-bold uppercase tracking-wider">
               About the School
@@ -38,29 +37,29 @@ export default function AboutTheSchool() {
               The Story Behind Things To Come International Academy
             </h2>
 
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-gold/15 border border-gold/30 text-gold text-xs font-semibold">
-              Placeholder text — biography to be added soon
-            </div>
-
             <p className="text-slate-200 text-base leading-relaxed">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+              Guided by a teacher’s conviction that every child deserves the chance to learn, grow, and discover their potential, Things To Come International Academy opened its doors on <strong className="text-white">8 May 2008</strong>. It began humbly as a crèche with just three children — one girl and two boys.
             </p>
 
             <p className="text-slate-300 text-base leading-relaxed">
-              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus, nulla gravida orci a odio.
+              From that small beginning, the school grew into nursery, primary, and secondary education. Across almost two decades, approximately <strong className="text-white">500 pupils and students</strong> have passed through our classrooms, each nurtured with a commitment to learning, character, and dignity.
+            </p>
+
+            <p className="text-slate-300 text-base leading-relaxed">
+              Our motto, <em className="font-serif text-gold font-semibold">“First Among Equals”</em>, expresses our belief that every child should strive for excellence while showing respect for others. Sustaining a school for nearly 20 years has demanded sacrifice, perseverance, and continual adaptation — providing resources, developing teachers, supporting families, and keeping pace with changing educational needs so that each learner grows academically, socially, and spiritually.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-4 pt-2">
               <div className="bg-white/5 border border-white/15 rounded-2xl p-5">
-                <p className="font-serif font-bold text-lg text-gold">Placeholder Heading</p>
+                <p className="font-serif font-bold text-lg text-gold">Founded 8 May 2008</p>
                 <p className="text-sm text-horizon mt-1 leading-relaxed">
-                  Nam nullam libero quam, euismod sit amet mollis quis, porta quis est. Aliquam erat volutpat.
+                  From a three-child crèche to a complete Pre-Nursery, Primary, and Secondary academy.
                 </p>
               </div>
               <div className="bg-white/5 border border-white/15 rounded-2xl p-5">
-                <p className="font-serif font-bold text-lg text-gold">Placeholder Heading</p>
+                <p className="font-serif font-bold text-lg text-gold">500+ Learners</p>
                 <p className="text-sm text-horizon mt-1 leading-relaxed">
-                  Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+                  Pupils and students shaped by our motto, “First Among Equals,” over 18 years.
                 </p>
               </div>
             </div>

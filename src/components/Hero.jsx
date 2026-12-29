@@ -5,7 +5,7 @@ const HERO_CARD = 'gallery-images/admissions-open.jpg';
 
 export default function Hero({ onOpenVisit, onDownloadBrochure }) {
   return (
-    <section className="relative bg-navy overflow-hidden">
+    <section className="relative bg-navy dark:bg-night-soft overflow-hidden">
       <div className="absolute inset-0">
         <img
           src={HERO_BACKDROP}
@@ -13,7 +13,7 @@ export default function Hero({ onOpenVisit, onDownloadBrochure }) {
           alt="Students learning in a bright classroom"
           className="w-full h-full object-cover object-center opacity-25"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/95 to-navy/80" />
+        <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/95 to-navy/80 dark:from-night dark:via-night/95 dark:to-night/80" />
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
@@ -69,7 +69,7 @@ export default function Hero({ onOpenVisit, onDownloadBrochure }) {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="bg-alabaster rounded-3xl p-4 sm:p-5 shadow-2xl border-4 border-white/15">
+            <div className="bg-alabaster dark:bg-night-card rounded-3xl p-4 sm:p-5 shadow-2xl border-4 border-white/15">
               <div className="relative rounded-2xl overflow-hidden aspect-[4/3]">
                 <img
                   src={HERO_CARD}
@@ -77,7 +77,7 @@ export default function Hero({ onOpenVisit, onDownloadBrochure }) {
                   alt="Teacher guiding students at Things To Come International Academy"
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute bottom-3 left-3 right-3 bg-navy/90 backdrop-blur-md text-white p-3.5 rounded-xl border border-white/10">
+                <div className="absolute bottom-3 left-3 right-3 bg-navy/90 dark:bg-night/95 backdrop-blur-md text-white p-3.5 rounded-xl border border-white/10">
                   <p className="text-xs uppercase tracking-wider text-gold font-bold">Admissions Open for New Intake</p>
                   <p className="text-sm font-medium mt-0.5">Crèche • Pre-Nursery • Nursery • Primary • JSS 1–3 • SSS 1–3</p>
                 </div>
@@ -85,15 +85,15 @@ export default function Hero({ onOpenVisit, onDownloadBrochure }) {
 
               <div className="mt-4 flex items-center justify-between px-2 py-1">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-10 h-10 rounded-full bg-horizon-soft flex items-center justify-center text-navy">
+                  <div className="w-10 h-10 rounded-full bg-horizon-soft dark:bg-white/10 flex items-center justify-center text-navy dark:text-gold">
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <div>
-                    <p className="text-xs font-bold text-navy">Government Approved</p>
-                    <p className="text-xs text-slate-500">Ministry of Education Accredited</p>
+                    <p className="text-xs font-bold text-navy dark:text-white">Government Approved</p>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">Ministry of Education Accredited</p>
                   </div>
                 </div>
-                <a href="#admissions" className="text-xs font-bold text-navy underline decoration-gold decoration-2 underline-offset-4 hover:text-navy-light">
+                <a href="#admissions" className="text-xs font-bold text-navy dark:text-gold underline decoration-gold decoration-2 underline-offset-4 hover:text-navy-light">
                   How to Apply &rarr;
                 </a>
               </div>

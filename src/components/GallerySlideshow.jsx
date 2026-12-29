@@ -23,7 +23,7 @@ export default function GallerySlideshow({ item, active, onOpenLightbox }) {
 
   return (
     <div
-      className="relative h-56 overflow-hidden bg-navy/5"
+      className="relative h-56 overflow-hidden bg-navy/5 dark:bg-night/60"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >

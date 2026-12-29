@@ -50,34 +50,34 @@ export default function Admissions({ onDownloadBrochure }) {
   const [openFaq, setOpenFaq] = useState(0);
 
   return (
-    <section id="admissions" className="py-16 sm:py-24 bg-alabaster border-y border-slate-200/80">
+    <section id="admissions" className="py-16 sm:py-24 bg-alabaster dark:bg-night border-y border-slate-200/80 dark:border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16 space-y-3">
-          <span className="inline-block px-3.5 py-1 rounded-full bg-horizon-soft text-navy text-xs font-bold uppercase tracking-wider">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-horizon-soft dark:bg-white/10 text-navy dark:text-gold text-xs font-bold uppercase tracking-wider">
             Simple &amp; Transparent Enrollment
           </span>
-          <h2 className="font-serif font-bold text-2xl sm:text-4xl text-navy">
+          <h2 className="font-serif font-bold text-2xl sm:text-4xl text-navy dark:text-white">
             How to Enroll Your Child
           </h2>
-          <p className="text-slate-600 text-base">
+          <p className="text-slate-600 dark:text-slate-300 text-base">
             We believe in personal connection. Our admissions process is straightforward and conducted directly at our administrative office.
           </p>
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
           {steps.map((step, i) => (
-            <div key={step.title} className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm relative">
-              <div className={`w-10 h-10 rounded-full font-serif font-bold flex items-center justify-center text-lg mb-4 ${i === 3 ? 'bg-gold text-navy' : 'bg-navy text-gold'}`}>
+            <div key={step.title} className="bg-white dark:bg-night-card p-6 rounded-2xl border border-slate-200 dark:border-white/10 shadow-sm relative">
+              <div className={`w-10 h-10 rounded-full font-serif font-bold flex items-center justify-center text-lg mb-4 ${i === 3 ? 'bg-gold text-navy' : 'bg-navy dark:bg-navy-light text-gold'}`}>
                 {i + 1}
               </div>
-              <h3 className="font-serif font-bold text-lg text-navy mb-2">{step.title}</h3>
-              <p className="text-sm text-slate-600 leading-relaxed">{step.body}</p>
+              <h3 className="font-serif font-bold text-lg text-navy dark:text-white mb-2">{step.title}</h3>
+              <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{step.body}</p>
             </div>
           ))}
         </div>
 
         <div className="grid lg:grid-cols-12 gap-8 items-start">
-          <div className="lg:col-span-5 bg-navy text-white p-7 sm:p-8 rounded-3xl shadow-lg">
+          <div className="lg:col-span-5 bg-navy dark:bg-night-soft text-white p-7 sm:p-8 rounded-3xl shadow-lg">
             <div className="inline-flex items-center gap-2 text-gold text-xs font-bold uppercase tracking-wider mb-3">
               <FolderCheck className="w-4 h-4" />
               <span>Admissions Checklist</span>
@@ -110,7 +110,7 @@ export default function Admissions({ onDownloadBrochure }) {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <h3 className="font-serif font-bold text-xl sm:text-2xl text-navy mb-2">
+            <h3 className="font-serif font-bold text-xl sm:text-2xl text-navy dark:text-white mb-2">
               Frequently Asked Questions by Parents
             </h3>
 
@@ -118,15 +118,15 @@ export default function Admissions({ onDownloadBrochure }) {
               {faqs.map((faq, index) => {
                 const isOpen = openFaq === index;
                 return (
-                  <div key={faq.question} className="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                  <div key={faq.question} className="bg-white dark:bg-night-card rounded-2xl border border-slate-200 dark:border-white/10 overflow-hidden">
                     <button
                       onClick={() => setOpenFaq(isOpen ? -1 : index)}
-                      className="w-full flex items-center justify-between p-5 text-left font-bold text-navy hover:bg-horizon-soft/40 transition cursor-pointer"
+                      className="w-full flex items-center justify-between p-5 text-left font-bold text-navy dark:text-white hover:bg-horizon-soft/40 dark:hover:bg-white/5 transition cursor-pointer"
                     >
                       <span>{faq.question}</span>
-                      <ChevronDown className={`w-5 h-5 text-navy transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`} />
+                      <ChevronDown className={`w-5 h-5 text-navy dark:text-gold transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`} />
                     </button>
-                    <div className={`${isOpen ? '' : 'hidden'} px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3`}>
+                    <div className={`${isOpen ? '' : 'hidden'} px-5 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-white/10 pt-3`}>
                       {faq.answer}
                     </div>
                   </div>
