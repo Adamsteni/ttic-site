@@ -11,7 +11,7 @@ export const galleryItems = [
     badgeClass: 'bg-navy/90 text-gold',
     fallback: 'https://placehold.co/800x500/0F294A/F2B705?text=Science+Laboratory',
     title: 'Modern Science Laboratories',
-    description: 'Fully stocked Physics, Chemistry & Biology labs for practical WAEC/NECO mastery.',
+    description: 'Fully stocked Physics, Chemistry & Biology labs for practical WAEC, NECO & NABTEB mastery.',
     alt: 'Secondary School Science Laboratory',
     slides: ['https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80'],
   },

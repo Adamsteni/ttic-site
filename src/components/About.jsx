@@ -1,7 +1,7 @@
 import { BookOpen, Sun } from 'lucide-react';
 
 const pillars = [
-  { title: 'Academic Rigor', subtitle: 'NERDC & WAEC' },
+  { title: 'Academic Rigor', subtitle: 'WAEC • NECO • NABTEB' },
   { title: 'Moral Uprightness', subtitle: 'Character First' },
   { title: 'Safe Campus', subtitle: '24/7 Security' },
   { title: 'STEM & ICT', subtitle: 'Digital Readiness' },
@@ -60,7 +60,7 @@ export default function About() {
                 </div>
                 <h3 className="font-serif font-bold text-lg text-navy dark:text-white mb-2">Our Mission</h3>
                 <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  To deliver a balanced blend of the Nigerian curriculum and modern global best practices through dedicated teachers, safe facilities, and strong home-school partnerships.
+                  To deliver a balanced blend of the Nigerian and West African curriculum and modern global best practices through dedicated teachers, safe facilities, and strong home-school partnerships.
                 </p>
               </div>
             </div>

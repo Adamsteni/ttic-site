@@ -38,7 +38,7 @@ const tiers = [
     subtitle: 'Basic 1 – Basic 6 (Lower & Upper Primary)',
     description: 'Building strong literacy, analytical mathematics, and scientific curiosity while instilling discipline, public speaking confidence, and civic responsibility.',
     features: [
-      'Enriched NERDC curriculum + Quantitative & Verbal Reasoning',
+      'Enriched Nigerian & West African curriculum + Quantitative & Verbal Reasoning',
       'Hands-on ICT, coding basics & elementary science',
       'French language, Nigerian languages & Creative Arts',
       'Thorough National & State Common Entrance preparation',
@@ -63,7 +63,7 @@ const tiers = [
     features: [
       'Dedicated Science, Commercial & Humanities streams',
       'Equipped Physics, Chemistry, Biology & ICT laboratories',
-      'Intensive coaching for BECE, WAEC, NECO & JAMB UTME',
+      'Intensive coaching for BECE, WAEC, NECO, NABTEB & JAMB UTME',
       'Debate club, JETS club, leadership prefectship & career guidance',
     ],
     checkClass: 'text-navy dark:text-gold',

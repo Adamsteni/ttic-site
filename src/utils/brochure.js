@@ -119,7 +119,7 @@ export async function downloadBrochure() {
       {
         name: 'Secondary School',
         age: 'Ages 11 - 17  |  JSS 1 - SSS 3',
-        body: 'Academic depth for BECE, WAEC, NECO and JAMB, with science, commercial and humanities streams plus leadership mentoring.',
+        body: 'Academic depth for BECE, WAEC, NECO, NABTEB and JAMB, with science, commercial and humanities streams. Also an examination centre.',
         bg: C.horizonSoft,
         accent: C.navy,
       },

@@ -31,7 +31,7 @@ export default function Hero({ onOpenVisit, onDownloadBrochure }) {
             </h1>
 
             <p className="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl">
-              At <strong className="text-white">Things To Come International Academy</strong>, we combine sound Nigerian curriculum standards (NERDC, BECE, WAEC &amp; NECO) with strong moral character, modern ICT literacy, and individualized care in a serene learning environment.
+              At <strong className="text-white">Things To Come International Academy</strong>, we combine sound Nigerian and West African curriculum standards (NERDC, BECE, WAEC, NECO &amp; NABTEB) with strong moral character, modern ICT literacy, and individualized care in a serene learning environment.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-2">
@@ -59,7 +59,7 @@ export default function Hero({ onOpenVisit, onDownloadBrochure }) {
               </div>
               <div>
                 <p className="font-serif font-bold text-2xl sm:text-3xl text-white">96%</p>
-                <p className="text-xs sm:text-sm text-horizon">WAEC &amp; BECE Pass Rate</p>
+                <p className="text-xs sm:text-sm text-horizon">National Exam Pass Rate</p>
               </div>
               <div>
                 <p className="font-serif font-bold text-2xl sm:text-3xl text-gold">13+</p>

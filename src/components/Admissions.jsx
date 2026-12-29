@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     question: 'Do you provide school bus transportation?',
-    answer: 'Yes. We operate a well-maintained, air-conditioned school bus with a trained attendant, serving major residential estates and adjoining districts. Route availability can be confirmed during your campus visit.',
+    answer: 'Yes. We operate a well-maintained school bus service with a trained attendant, serving major residential estates and adjoining districts. Routes and availability can be confirmed during your campus visit.',
   },
   {
     question: 'How can parents obtain the school fee structure?',

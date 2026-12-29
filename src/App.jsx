@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
+import ExamCentre from './components/ExamCentre.jsx';
 import About from './components/About.jsx';
 import AcademicTiers from './components/AcademicTiers.jsx';
 import Admissions from './components/Admissions.jsx';
@@ -82,6 +83,7 @@ export default function App() {
 
       <main>
         <Hero onOpenVisit={openVisit} onDownloadBrochure={handleDownloadBrochure} />
+        <ExamCentre />
         <About />
         <AcademicTiers onOpenVisit={openVisit} />
         <Admissions onDownloadBrochure={handleDownloadBrochure} />
