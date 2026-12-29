@@ -50,7 +50,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-gold flex-shrink-0" />
-                <span>admissions@thingstocomeacademy.edu.ng</span>
+                <span>thingstocomeacademy124@gmail.com</span>
               </li>
             </ul>
           </div>

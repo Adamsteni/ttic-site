@@ -46,7 +46,7 @@ export default function Contact({ onTourSubmitted }) {
                   <p className="text-sm text-slate-600 dark:text-slate-300 mt-0.5">
                     <a href="tel:+2348033666525" className="hover:text-navy dark:hover:text-gold font-semibold">+234 803 366 6525</a>
                   </p>
-                  <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Email: admissions@thingstocomeacademy.edu.ng</p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Email: thingstocomeacademy124@gmail.com</p>
                 </div>
               </div>
 
