@@ -42,7 +42,7 @@ export default function AboutTheSchool() {
             </p>
 
             <p className="text-slate-300 text-base leading-relaxed">
-              From that small beginning, the school grew into nursery, primary, and secondary education. Across almost two decades, <strong className="text-white">500+ PUPILS AND STUDENTS</strong> have passed through our classrooms, each nurtured with a commitment to learning, character, and dignity.
+              From that small beginning, the school grew into nursery, primary, and secondary education. Across almost two decades, <strong className="text-white">500+ pupils and students</strong> have passed through our classrooms, each nurtured with a commitment to learning, character, and dignity.
             </p>
 
             <p className="text-slate-300 text-base leading-relaxed">
